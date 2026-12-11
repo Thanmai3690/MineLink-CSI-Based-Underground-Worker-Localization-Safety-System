@@ -80,9 +80,3 @@ Evaluated across 870 test records (`850 / 870` exact grid matches = **97.70% gri
 * **Machine Learning & Analysis:** Python, `scikit-learn` (SVC, RandomForestClassifier, KNeighborsClassifier, StandardScaler), `NumPy`, `Pandas`, `Matplotlib`
 
 ---
-
-## 👥 Authors & Guidance
-
-* **Team:** N. Thanmai Sree, P. Rishitha, B. Chenchu Lakshmi, G. Tejaswini  
-* **Supervisor:** Dr. Rupesh Kumar, Professor, Department of ECE, SRM University-AP
-```[cite: 1, 2, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23]
